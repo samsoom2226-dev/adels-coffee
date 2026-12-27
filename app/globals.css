@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #fbf6f0;
+  --color-brand-100: #f4e7d7;
+  --color-brand-200: #e7cdae;
+  --color-brand-300: #d4a97c;
+  --color-brand-400: #bd8452;
+  --color-brand-500: #a2673a;
+  --color-brand-600: #87512d;
+  --color-brand-700: #6c3f24;
+  --color-brand-800: #4e2c19;
+  --color-brand-900: #2f1a0e;
+  --color-accent-400: #f6be45;
+  --color-accent-500: #eaa51c;
+  --font-sans: "Tajawal", "Noto Kufi Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+}
+
+html,
+body {
+  background: var(--color-brand-50);
+  color: #1c1917;
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+  font-feature-settings: "tnum";
+}
+
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl px-5 text-base font-bold transition active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-brand-800 text-white shadow-sm hover:bg-brand-900;
+}
+@utility btn-accent {
+  @apply btn bg-accent-400 text-brand-900 shadow-sm hover:bg-accent-500;
+}
+@utility btn-outline {
+  @apply btn border-2 border-brand-800 bg-white text-brand-900 hover:bg-brand-100;
+}
+@utility btn-ghost {
+  @apply btn bg-brand-100 text-brand-900 hover:bg-brand-200;
+}
+@utility btn-danger {
+  @apply btn bg-red-700 text-white hover:bg-red-800;
+}
+@utility card {
+  @apply rounded-3xl bg-white p-4 shadow-sm ring-1 ring-brand-200;
+}
+@utility input {
+  @apply block min-h-12 w-full rounded-2xl border-2 border-brand-200 bg-white px-4 text-lg text-stone-900 placeholder:text-stone-400 focus:border-brand-700 focus:outline-none;
+}
+@utility label {
+  @apply mb-1.5 block text-base font-bold text-brand-900;
+}
+@utility chip {
+  @apply inline-flex min-h-10 items-center gap-1 rounded-full border-2 px-4 text-sm font-bold transition;
+}
